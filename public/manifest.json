@@ -1,0 +1,17 @@
+{
+  "name": "Site Tracker",
+  "short_name": "Site Tracker",
+  "description": "Construction & Design Company Expense Tracker",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#d97706",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
